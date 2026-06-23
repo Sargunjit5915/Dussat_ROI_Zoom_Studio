@@ -7,32 +7,6 @@ All processing happens in the browser; **the video never leaves the device.**
 
 ---
 
-## Deploy to Vercel
-
-**Option A — drag & drop (no tools needed)**
-1. Go to https://vercel.com and sign in (free).
-2. Click **Add New… → Project → Deploy** and drag this whole folder in,
-   OR go to https://vercel.com/new and drop the folder onto the page.
-3. Vercel gives you a live URL in a few seconds. Share it with anyone.
-
-**Option B — Vercel CLI**
-```bash
-npm i -g vercel
-cd dussat_roi_web
-vercel            # follow the prompts; accept defaults
-vercel --prod     # promote to your production URL
-```
-
-**Option C — GitHub**
-1. Push this folder to a GitHub repo.
-2. In Vercel: **Add New → Project → Import** that repo. Deploy.
-   (No build step — it's a static site. Framework preset: "Other".)
-
-> It's a single static `index.html`, so any static host works too
-> (Netlify, GitHub Pages, Cloudflare Pages, or just open the file locally).
-
----
-
 ## Using the app
 - **Open video** or drag a file onto the page
 - **Drag a box** on the video → zoom into that region (repeat to zoom further)
